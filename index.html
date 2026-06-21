@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YENNIWAHOOD | Hajj & Umrah Premium Agent </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #E5A991; /* Soft Peach / Rose Gold */
+            --primary-dark: #C88A72;
+            --secondary: #1F1F1F; /* Dark Charcoal */
+            --bg-light: #FFF8F6;
+            --text-dark: #2D2D2D;
+            --text-muted: #666666;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--white);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navbar */
+        header {
+            background-color: var(--bg-light);
+            padding: 20px 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--primary-dark);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-dark);
+        }
+
+        .btn-header {
+            background-color: var(--secondary);
+            color: var(--white);
+            padding: 10px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.3s;
+        }
+
+        .btn-header:hover {
+            background-color: var(--primary-dark);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--bg-light) 60%, #FCEEE9 100%);
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            line-height: 1.2;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 span {
+            color: var(--primary-dark);
+        }
+
+        .hero-content p {
+            font-size: 16px;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--white);
+            color: var(--secondary);
+            padding: 14px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 25px rgba(229,169,145,0.3);
+        }
+
+        .btn-primary i {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 8px;
+            border-radius: 50%;
+            font-size: 12px;
+        }
+
+        .hero-image {
+            position: relative;
+            text-align: center;
+        }
+
+        /* Placeholder Lingkaran Gambar untuk Ilustrasi Foto Berhijab */
+        .hero-image .img-placeholder {
+            width: 420px;
+            height: 480px;
+            background: #EAD5CD url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600') center/cover no-repeat; /* Ganti dengan URL foto berhijab Anda */
+            border-radius: 30px;
+            margin: 0 auto;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .hero-bg-text {
+            position: absolute;
+            bottom: -20px;
+            right: 0;
+            font-size: 80px;
+            font-weight: 700;
+            color: rgba(0,0,0,0.03);
+            z-index: 0;
+            white-space: nowrap;
+        }
+
+        /* Social Proof / Trust Banner */
+        .trust-section {
+            padding: 40px 0;
+            text-align: center;
+            border-bottom: 1px solid #EEE;
+        }
+
+        .trust-section h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 25px;
+            color: var(--text-muted);
+        }
+
+        .trust-section h3 span {
+            color: var(--primary-dark);
+        }
+
+        .logos-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            opacity: 0.6;
+        }
+
+        .logos-grid i {
+            font-size: 28px;
+        }
+
+        /* Problem Section */
+        .problem-section {
+            padding: 100px 0;
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .problem-left h2 {
+            font-size: 36px;
+            color: var(--secondary);
+            margin-bottom: 15px;
+        }
+
+        .problem-left h2 span {
+            color: var(--primary-dark);
+        }
+
+        .btn-accent {
+            display: inline-block;
+            background-color: #FF6F61;
+            color: var(--white);
+            padding: 12px 28px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(255,111,97,0.3);
+        }
+
+        .problem-list {
+            list-style: none;
+        }
+
+        .problem-list li {
+            margin-bottom: 15px;
+            position: relative;
+            padding-left: 25px;
+            color: var(--text-muted);
+        }
+
+        .problem-list li::before {
+            content: "•";
+            color: var(--primary-dark);
+            font-size: 24px;
+            position: absolute;
+            left: 0;
+            top: -5px;
+        }
+
+        .problem-right-img {
+            width: 100%;
+            height: 400px;
+            background: #DDD url('https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&q=80&w=600') center/cover;
+            border-radius: 20px;
+        }
+
+        /* Profile / About Section */
+        .about-section {
+            padding: 80px 0;
+            background-color: var(--bg-light);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr 0.5fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-img-1 {
+            width: 100%;
+            height: 350px;
+            background: #CCC url('https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&q=80&w=400') center/cover;
+            border-radius: 20px;
+        }
+
+        .about-img-2 {
+            width: 100%;
+            height: 200px;
+            background: #BBB url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=300') center/cover;
+            border-radius: 20px;
+            margin-top: 100px;
+        }
+
+        .about-content h4 {
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-size: 14px;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .about-content h2 {
+            font-size: 36px;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .about-content h2 span {
+            color: var(--primary-dark);
+        }
+
+        .about-stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 30px;
+        }
+
+        .stat-item h3 {
+            font-size: 32px;
+            color: var(--secondary);
+        }
+
+        /* Services Section */
+        .services-section {
+            padding: 100px 0;
+        }
+
+        .services-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 50px;
+        }
+
+        .services-header h2 {
+            font-size: 36px;
+        }
+
+        .services-header h2 span {
+            color: var(--primary-dark);
+        }
+
+        .services-toggle {
+            display: flex;
+            background: var(--bg-light);
+            padding: 5px;
+            border-radius: 30px;
+        }
+
+        .toggle-btn {
+            padding: 10px 25px;
+            border: none;
+            background: transparent;
+            font-weight: 600;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .toggle-btn.active {
+            background: var(--secondary);
+            color: var(--white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--bg-light);
+            border-radius: 20px;
+            padding: 30px;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: var(--secondary);
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .service-img {
+            width: 100%;
+            height: 180px;
+            background: #EEE;
+            border-radius: 15px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Testimonial / Story Section */
+        .story-section {
+            padding: 100px 0;
+            background-color: var(--white);
+        }
+
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .story-left h2 {
+            font-size: 28px;
+            font-weight: 400;
+            line-height: 1.5;
+            margin-bottom: 30px;
+        }
+
+        .story-video-placeholder {
+            width: 100%;
+            height: 350px;
+            background: #2D2D2D url('https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&q=80&w=800') center/cover;
+            border-radius: 25px;
+            position: relative;
+        }
+
+        /* Video Section Large */
+        .video-wide-section {
+            padding: 60px 0;
+            background: linear-gradient(to bottom, var(--white) 50%, #FCEEE9 50%);
+        }
+
+        .video-container {
+            width: 100%;
+            height: 500px;
+            background: #333 url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=1200') center/cover;
+            border-radius: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .play-btn {
+            width: 80px;
+            height: 80px;
+            background: var(--white);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            color: var(--primary-dark);
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .play-btn:hover {
+            transform: scale(1.1);
+        }
+
+        /* Insights / Blog Section */
+        .insights-section {
+            padding: 100px 0;
+        }
+
+        .insights-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        .insights-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+        }
+
+        .main-blog {
+            background: var(--white);
+        }
+
+        .main-blog img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+
+        .side-blog {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .side-blog-item {
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .side-blog-item img {
+            width: 120px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        /* CTA Banner */
+        .cta-banner {
+            background: linear-gradient(135deg, #FCEEE9 0%, var(--bg-light) 100%);
+            border-radius: 30px;
+            padding: 60px;
+            margin: 80px 0;
+            display: grid;
+            grid-template-columns: 0.5fr 1.5fr;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .cta-avatar {
+            width: 180px;
+            height: 180px;
+            background: #CCC url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=300') center/cover;
+            border-radius: 50%;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--white);
+            padding: 60px 0 30px 0;
+            border-top: 1px solid #EEE;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr) 1.5fr;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .footer-col h5 {
+            font-size: 16px;
+            margin-bottom: 20px;
+            color: var(--secondary);
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col ul li a {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        .newsletter-box input {
+            padding: 12px 20px;
+            border: 1px solid #DDD;
+            border-radius: 25px;
+            width: 70%;
+            margin-right: 10px;
+        }
+
+        .footer-bottom-text {
+            font-size: 8vw;
+            font-weight: 700;
+            color: rgba(0,0,0,0.02);
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            user-select: none;
+        }
+
+        @media (max-width: 968px) {
+            .hero-grid, .problem-grid, .about-grid, .services-grid, .story-grid, .insights-grid, .cta-banner, .footer-grid {
+                grid-template-columns: 1fr !important;
+            }
+            .about-img-2, .cta-avatar { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">YENNY<span>WAHOOD</span></div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#services">Layanan Premium</a></li>
+                    <li><a href="#insights">Artikel</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+                <a href="#" class="btn-header">Ikut Coach</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Raih Umroh Makbul,<br><span>Tumbuh Sukses Berjamaah.</span></h1>
+                    <p>Membantu Anda melangkah ke Tanah Suci dengan layanan VVIP & membimbing Anda mencapai puncak kesuksesan finansial serta spiritual melalui komunitas bisnis berkah.</p>
+                    <a href="#" class="btn-primary">
+                        Mulai Konsultasi <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="hero-image">
+                    <div class="img-placeholder"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-text">AMALIA DAVID</div>
+    </section>
+
+    <section class="trust-section">
+        <div class="container">
+            <h3>Dipercaya oleh <span>5,000+</span> Jamaah Alumni Umroh & Mitra Pebisnis</h3>
+            <div class="logos-grid">
+                <div><i class="fa-solid fa-kaaba"></i> Kemenag RI</div>
+                <div><i class="fa-solid fa-award"></i> Akreditasi A</div>
+                <div><i class="fa-solid fa-handshake-angle"></i> Komunitas Berkah</div>
+                <div><i class="fa-solid fa-shield-halved"></i> 100% Amanah</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="problem-section">
+        <div class="container">
+            <div class="problem-grid">
+                <div class="problem-left">
+                    <a href="#" class="btn-accent">Solusi Umroh & Bisnis</a>
+                    <h2>Bingung Memilih Travel Berizin resmi atau <span>Ingin Bisnis yang Auto-Berkah?</span></h2>
+                    <ul class="problem-list">
+                        <li>Khawatir travel bodong dan fasilitas tidak sesuai janji premium?</li>
+                        <li>Ingin beribadah sekaligus punya mentor bisnis yang membimbing dari nol?</li>
+                        <li>Mencari lingkaran pertemanan (circle) positif yang saling mendukung sukses dunia akhirat?</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="problem-right-img"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img-1"></div>
+                <div class="about-content">
+                    <h4>Mengenal Lebih Dekat</h4>
+                    <h2>Mitra Perjalanan Spiritual & <span>Growth Partner Bisnis Anda</span></h2>
+                    <p>Saya percaya bahwa perjalanan ke Baitullah adalah panggilan jiwa yang harus dipersiapkan dengan pelayanan terbaik. Di sisi lain, kemandirian ekonomi umat adalah pilar kekuatan kita. Bersama saya, Anda tidak hanya berangkat ibadah dengan tenang, tapi juga dibimbing untuk sukses bersama di ekosistem bisnis Syariah terpercaya.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>10+</h3>
+                            <p>Tahun Pengalaman</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>55+</h3>
+                            <p>Grup Keberangkatan</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-img-2"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="services-header">
+                <div>
+                    <h2>Bagaimana Saya<br><span>Membimbing Anda</span></h2>
+                </div>
+                <div class="services-toggle">
+                    <button class="toggle-btn active">Layanan Utama</button>
+                    <button class="toggle-btn">Jadwal</button>
+                </div>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Umroh Premium & VVIP</h3>
+                    <p>Fasilitas hotel bintang 5 sedekat langkah kaki ke Masjidil Haram, penerbangan langsung, dan bimbingan manasik eksklusif sesuai sunnah.</p>
+                    <div class="service-img" style="background-image: url('https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&q=80&w=400');"></div>
+                </div>
+                <div class="service-card">
+                    <h3>Haji Furoda / Khusus</h3>
+                    <p>Kepastian keberangkatan tanpa antre bertahun-tahun dengan tenda AC premium di Arafah & Mina, serta pendampingan penuh.</p>
+                    <div class="service-img" style="background-image: url('https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&q=80&w=400');"></div>
+                </div>
+                <div class="service-card">
+                    <h3>Mentorship Sukses Bersama</h3>
+                    <p>Bimbingan bisnis langsung (coaching) privat atau grup untuk membangun aset, manajemen finansial, dan syiar umroh berpenghasilan.</p>
+                    <div class="service-img" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=400');"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="story-section">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-left">
+                    <h2>"Perjalanan Umroh Premium yang mengubah hidup. Dibimbing langsung dari manasik hingga pulang ke tanah air, bahkan sekarang diajari cara punya bisnis travel sendiri!"</h2>
+                    <p><strong>- Hj. Sarah, Pengusaha Restoran (Alumni Umroh & Mitra Coach)</strong></p>
+                </div>
+                <div>
+                    <div class="story-video-placeholder"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="video-wide-section">
+        <div class="container">
+            <div class="video-container">
+                <div class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="insights-section" id="insights">
+        <div class="container">
+            <div class="insights-header">
+                <h2>Inspirasi & <span>Edukasi Pilihan</span></h2>
+                <a href="#" class="btn-header" style="background: var(--primary); color: white;">Lihat Semua</a>
+            </div>
+
+            <div class="insights-grid">
+                <div class="main-blog">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=600" alt="Blog 1">
+                    <h3>5 Persiapan Wajib Sebelum Memilih Paket Umroh Premium</h3>
+                    <p style="color: var(--text-muted); font-size:14px; margin-top:10px;">Pastikan aspek legalitas, kenyamanan hotel, dan kejelasan rute penerbangan demi kekhusyukan ibadah Anda...</p>
+                </div>
+                <div class="side-blog">
+                    <div class="side-blog-item">
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&q=80&w=200" alt="Blog 2">
+                        <div>
+                            <h4>Rahasia Membangun Bisnis Berkah dengan Berjamaah</h4>
+                        </div>
+                    </div>
+                    <div class="side-blog-item">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=200" alt="Blog 3">
+                        <div>
+                            <h4>Mengatur Manajemen Waktu antara Bisnis dan Ibadah Khusyuk</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="cta-banner">
+            <div class="cta-avatar"></div>
+            <div>
+                <h2 style="font-size:32px; margin-bottom:15px;">Dapatkan Tips Harian Seputar Umroh & Bisnis Berkah Langsung ke WhatsApp Anda</h2>
+                <a href="#" class="btn-header" style="padding:15px 35px; background:var(--secondary);">Hubungi Saya <i class="fa-brands fa-whatsapp" style="margin-left:5px;"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">AMALIA<span>DAVID</span></div>
+                    <p style="font-size:12px; color:var(--text-muted); margin-top:15px;">Premium Travel Agent & Business Coach Berbasis Syariah.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Menu</h5>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Tentang</a></li>
+                        <li><a href="#">Layanan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Layanan</h5>
+                    <ul>
+                        <li><a href="#">Umroh VIP</a></li>
+                        <li><a href="#">Haji Furoda</a></li>
+                        <li><a href="#">Business Coaching</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Legalitas</h5>
+                    <ul>
+                        <li><a href="#">Kemenag RI</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Newsletter</h5>
+                    <div class="newsletter-box">
+                        <input type="email" placeholder="Email Anda">
+                        <button style="background:var(--primary-dark); border:none; color:white; padding:12px; border-radius:50%; cursor:pointer;"><i class="fa-solid fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <hr style="border:none; border-top:1px solid #EEE; margin-bottom:30px;">
+            <div class="footer-bottom-text">AMALIA DAVID</div>
+        </div>
+    </footer>
+
+</body>
+</html>
